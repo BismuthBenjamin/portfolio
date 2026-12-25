@@ -41,6 +41,14 @@ const DOSSIERS = {
     cover: "cover-01.jpg",
     alt: "Dossier hebdomadaire sur l'Amérique"
   },
+  pietons: {
+    name: "Plans piétons pour quatre communes",
+    pdf: "assets/pdf/plans-pietons.pdf",
+    dir: "assets/img/pietons/",
+    first: 2, last: 5,
+    cover: "cover-01.jpg",
+    alt: "Plans piétons pour quatre communes"
+  },
   cv: {
     name: "Curriculum vitæ",
     pdf: "assets/pdf/cv-benjamin-bismuth.pdf",

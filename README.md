@@ -14,6 +14,7 @@ Je recherche une alternance à partir de septembre 2027, pour le master 2 Géopo
 | [Où la canicule tue-t-elle dans le Val-de-Marne ?](https://bismuthbenjamin.github.io/portfolio/#canicule) · [carte interactive](https://bismuthbenjamin.github.io/portfolio/carte.html) | Santé et environnement | Insee, Institut Paris Region, IGN | QGIS, Leaflet |
 | [Protester au Liban et à Bahreïn](https://bismuthbenjamin.github.io/portfolio/#liban-bahrein) | Note exploratoire | ACLED | Tableur |
 | [Dossier hebdomadaire sur l'Amérique](https://bismuthbenjamin.github.io/portfolio/#amerique) | Cartographie géopolitique | OpenStreetMap, Natural Earth, Terrain Tiles | QGIS, Python |
+| [Plans piétons pour quatre communes](https://bismuthbenjamin.github.io/portfolio/#pietons) | Cartographie urbaine, exemples non commandés | OpenStreetMap, MEL, Ilévia, Île-de-France Mobilités | QGIS, Python, GDAL |
 
 Chaque dossier part d'une question précise et d'une hypothèse que les données peuvent contredire.
 Les choix de méthode, les seuils et les limites des données sont écrits dans le dossier lui-même.
