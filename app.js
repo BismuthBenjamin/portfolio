@@ -33,6 +33,14 @@ const DOSSIERS = {
     cover: "cover-01.jpg",
     alt: "Protester au Liban et à Bahreïn"
   },
+  amerique: {
+    name: "Dossier hebdomadaire sur l'Amérique",
+    pdf: "assets/pdf/dossier-amerique.pdf",
+    dir: "assets/img/amerique/",
+    first: 2, last: 6,                // s-03 à s-06 : les quatre cartes
+    cover: "cover-01.jpg",
+    alt: "Dossier hebdomadaire sur l'Amérique"
+  },
   cv: {
     name: "Curriculum vitæ",
     pdf: "assets/pdf/cv-benjamin-bismuth.pdf",
